@@ -89,3 +89,6 @@ Palikta kaip buvo (Excel klaidos ar mūsų sprendimai): 2-2 Gelžbetonis „6.29
 1. **Vienas duomenų šaltinis**: lentelė Stotelės (ID, pavadinimas, pusė, koord.) / Reisai (ID, maršruto Nr., dienos, autobusas `blk`, kryptis, pastaba) / Laikai (reiso ID, eilė, stotelė, laikas); generavimas tik iš jos; automatinis patikrinimas; GTFS eksportas (stops.lt / Google Maps).
 2. Įkelti naujus laikų papildymus; pataisyti numerių keitimo klaidas.
 3. Galimai: vietos planuoklyje (ligoninė, turgus… → artimiausia stotelė iš OSM), Vercel Web Analytics, kodo išvalymas.
+
+## Laikinas pranešimas antraštėje (2026-12-15)
+Geltonas išjungiamas pranešimas po pavadinimu: „Uždarytas tiltas – laikai gali skirtis“ (kai tiltas kartais uždaromas visiškai, iš abiejų pusių). Tekstas – `src/puslapis/sablonas.html` (`<div id="notice">` antraštės gale), logika – `programa.js` (`NOTICE`). Uždarius (✕) – `localStorage` `ap-notice` = `NOTICE`, tame įrenginyje nebesirodo. Naujam pranešimui pakeisti tekstą ir `NOTICE` reikšmę (pvz. `tiltas-2027-01`) – rodysis vėl visiems. Išjungti visai: `<div id="notice" … hidden>` ištrinti (ar jo turinį) arba `programa.js` nerodyti (`n.hidden=false` eilutė). Ilgalaikis užrašas „Tilto remonto laikotarpis“ (apylanka į Užupį) – atskiras ir lieka.

@@ -770,6 +770,12 @@ function showMapOnPhone(){ if(isPhone()&&mapBig) document.getElementById('planba
 const PH=()=>innerWidth<1200?'Pasirinkite…':'Pasirinkite stotelę';
 // ---- atsimenamos paieškos (šiame telefone ir naršyklėje) ir nuoroda su stotelėmis: ?is=Kauno&i=Pašilė ----
 const store={get(k){try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+// ---- svarbus pranešimas antraštėje: uždarius neberodomas; naujam pranešimui – pakeisti NOTICE (rodysis vėl visiems) ----
+const NOTICE='tiltas-2026-12';
+(()=>{const n=document.getElementById('notice'); if(!n) return;
+  if(store.get('ap-notice')!==NOTICE) n.hidden=false;
+  n.querySelector('.ntx').onclick=()=>{ store.set('ap-notice',NOTICE); n.hidden=true; window.dispatchEvent(new Event('resize')); };
+})();
 let recent=(store.get('ap-recent')||[]).filter(x=>Array.isArray(x)&&NAMES.includes(x[0])&&NAMES.includes(x[1])&&x[0]!==x[1]).slice(0,3);
 function setUrl(){ try{const u=new URL(location.href); u.searchParams.delete('is'); u.searchParams.delete('i');
   if(plan.from&&plan.to&&plan.from!==plan.to){u.searchParams.set('is',plan.from); u.searchParams.set('i',plan.to);} history.replaceState(null,'',u);}catch(e){} }
