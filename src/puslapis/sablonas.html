@@ -476,6 +476,8 @@ body{grid-template-rows:auto minmax(0,1fr) auto}
 .notice .ntxt{flex:1;min-width:0;display:grid;gap:2px}
 .notice b{font-size:.95rem}
 .notice a{color:var(--ink);font-weight:700}
+.notice.xmas{background:#EAF5EE;border-color:#2F7D4F}
+.notice .nsig{font-style:italic;color:var(--muted)}
 .notice .ntx{flex:none;width:32px;height:32px;margin:-4px -4px 0 0;border:0;border-radius:8px;background:transparent;color:var(--ink);font-size:1rem;cursor:pointer}
 .notice .ntx:hover,.notice .ntx:focus-visible{background:rgba(20,33,61,.1)}
 @media (max-width:820px){.notice{font-size:.8rem;padding:8px 6px 8px 10px;gap:8px}.notice b{font-size:.88rem}}
@@ -494,7 +496,7 @@ body{grid-template-rows:auto minmax(0,1fr) auto}
 <a class="skip" href="#planbar">Pereiti prie kelionės paieškos</a><a class="skip" href="#panel">Pereiti prie maršrutų ir tvarkaraščių</a>
 <header id="apphead"><div class="ah-title"><h1><a href="/" id="homelink" title="Į pradžią">Ukmergės miesto autobusai</a></h1></div>
 <div class="ah-btns"><button type="button" id="tourbtn" class="hbtn" title="Kaip naudotis?" aria-label="Kaip naudotis? Atidaryti instrukciją">?</button><button type="button" id="fbbtn" class="hbtn" aria-label="Pranešk apie netikslumus arba pasiūlyk patobulinimą">!</button></div><button type="button" id="menubtn" class="hbtn menubtn" aria-label="Meniu" aria-haspopup="dialog" aria-controls="menudlg" aria-expanded="false">☰</button>
-<div id="notice" class="notice" role="note" aria-label="Svarbus pranešimas" hidden><span class="nic" aria-hidden="true">🚧</span><div class="ntxt"><b>Uždarytas tiltas – laikai gali skirtis</b><span>Kol tiltas uždarytas, autobusai gali važiuoti kitu laiku. Šioje programėlėje laikai neatnaujinti. Naujausia informacija – <a href="https://www.ukmergesautobusai.lt/" target="_blank" rel="noopener">autobusų parko svetainėje&nbsp;↗</a></span></div><button type="button" class="ntx" aria-label="Uždaryti pranešimą">✕</button></div></header>
+<div id="notice" class="notice xmas" role="note" aria-label="Šventinis sveikinimas" hidden><span class="nic" aria-hidden="true">🎄</span><div class="ntxt"><b>Linksmų šv. Kalėdų ir laimingų Naujųjų metų!</b><span>Švenčių dienų (gruodžio 24–27&nbsp;d. ir sausio&nbsp;1&nbsp;d.) autobusų laikai programėlėje suderinti su <a href="https://www.ukmergesautobusai.lt/naujienos/informacija-keleiviams-ukimerges-miesto-ir-priemiescio-autobusu-darbas-sventiniu-laikotarpiu-nuo-2026-12-24-iki-2026-12-27-ir-2027-01-01-dienomis/" target="_blank" rel="noopener">autobusų parko grafiku&nbsp;↗</a>. Saugių kelionių!</span><span class="nsig">— Deividas, programėlės autorius</span></div><button type="button" class="ntx" aria-label="Uždaryti pranešimą">✕</button></div></header>
 <div id="left"><div id="mapbar"></div><div id="planbar" role="search" aria-label="Kelionės planuoklis"></div><div id="map" role="region" aria-label="Maršrutų žemėlapis. Žemėlapis papildomas – visa informacija pateikta ir tekstu: maršrutų sąrašuose, tvarkaraščiuose ir planuoklio rezultatuose."></div></div>
 <main id="panel" tabindex="-1" aria-label="Maršrutai, tvarkaraščiai ir kelionės rezultatai"></main>
 <footer id="appfoot"><span>Žemėlapis: © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> (ODbL), Esri, <a href="https://leafletjs.com/" target="_blank" rel="noopener">Leaflet</a></span><span class="sep" aria-hidden="true">·</span><span>Projekto autorius: <b>Deividas Mickus</b></span></footer>
